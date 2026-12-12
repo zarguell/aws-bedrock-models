@@ -37,11 +37,101 @@
       }
     },
     {
+      "family": "Amazon",
+      "model": "Amazon Ergo",
+      "envs": {
+        "us-ew": {
+          "available": true,
+          "first_seen": "2026-12-12"
+        },
+        "govcloud": {
+          "available": false,
+          "first_seen": null
+        },
+        "dod": {
+          "available": false,
+          "first_seen": null
+        }
+      }
+    },
+    {
+      "family": "Amazon",
+      "model": "Titan Image Generator G1 v2",
+      "envs": {
+        "us-ew": {
+          "available": true,
+          "first_seen": "2026-12-12"
+        },
+        "govcloud": {
+          "available": false,
+          "first_seen": null
+        },
+        "dod": {
+          "available": false,
+          "first_seen": null
+        }
+      }
+    },
+    {
+      "family": "Amazon",
+      "model": "Titan Multimodal Embeddings G1",
+      "envs": {
+        "us-ew": {
+          "available": true,
+          "first_seen": "2026-12-12"
+        },
+        "govcloud": {
+          "available": false,
+          "first_seen": null
+        },
+        "dod": {
+          "available": false,
+          "first_seen": null
+        }
+      }
+    },
+    {
+      "family": "Amazon",
+      "model": "Titan Text Embeddings G1",
+      "envs": {
+        "us-ew": {
+          "available": true,
+          "first_seen": "2026-12-12"
+        },
+        "govcloud": {
+          "available": true,
+          "first_seen": "2026-12-12"
+        },
+        "dod": {
+          "available": true,
+          "first_seen": "2026-12-12"
+        }
+      }
+    },
+    {
+      "family": "Amazon",
+      "model": "Titan Text Embeddings V2",
+      "envs": {
+        "us-ew": {
+          "available": true,
+          "first_seen": "2026-12-12"
+        },
+        "govcloud": {
+          "available": true,
+          "first_seen": "2026-12-12"
+        },
+        "dod": {
+          "available": true,
+          "first_seen": "2026-12-12"
+        }
+      }
+    },
+    {
       "family": "Amazon Titan",
       "model": "Image Generator G1 v2",
       "envs": {
         "us-ew": {
-          "available": true,
+          "available": false,
           "first_seen": "2026-05-11"
         },
         "govcloud": {
@@ -59,7 +149,7 @@
       "model": "Multimodal Embeddings G1",
       "envs": {
         "us-ew": {
-          "available": true,
+          "available": false,
           "first_seen": "2026-05-11"
         },
         "govcloud": {
@@ -77,15 +167,15 @@
       "model": "Text Embeddings G1",
       "envs": {
         "us-ew": {
-          "available": true,
+          "available": false,
           "first_seen": "2026-05-11"
         },
         "govcloud": {
-          "available": true,
+          "available": false,
           "first_seen": "2026-05-11"
         },
         "dod": {
-          "available": true,
+          "available": false,
           "first_seen": "2026-06-26"
         }
       }
@@ -95,15 +185,15 @@
       "model": "Text Embeddings V2",
       "envs": {
         "us-ew": {
-          "available": true,
+          "available": false,
           "first_seen": "2026-05-11"
         },
         "govcloud": {
-          "available": true,
+          "available": false,
           "first_seen": "2026-05-11"
         },
         "dod": {
-          "available": true,
+          "available": false,
           "first_seen": "2026-06-26"
         }
       }
@@ -461,6 +551,24 @@
         "govcloud": {
           "available": true,
           "first_seen": "2026-11-14"
+        },
+        "dod": {
+          "available": false,
+          "first_seen": null
+        }
+      }
+    },
+    {
+      "family": "Anthropic",
+      "model": "Mythos 5.2",
+      "envs": {
+        "us-ew": {
+          "available": false,
+          "first_seen": null
+        },
+        "govcloud": {
+          "available": true,
+          "first_seen": "2026-12-12"
         },
         "dod": {
           "available": false,
@@ -1039,8 +1147,8 @@
           "first_seen": "2026-11-10"
         },
         "dod": {
-          "available": false,
-          "first_seen": null
+          "available": true,
+          "first_seen": "2026-12-12"
         }
       }
     },
@@ -1159,6 +1267,42 @@
         "us-ew": {
           "available": true,
           "first_seen": "2026-10-30"
+        },
+        "govcloud": {
+          "available": false,
+          "first_seen": null
+        },
+        "dod": {
+          "available": false,
+          "first_seen": null
+        }
+      }
+    },
+    {
+      "family": "OpenAI",
+      "model": "GPT 6.2 (Astra)",
+      "envs": {
+        "us-ew": {
+          "available": true,
+          "first_seen": "2026-12-12"
+        },
+        "govcloud": {
+          "available": false,
+          "first_seen": null
+        },
+        "dod": {
+          "available": false,
+          "first_seen": null
+        }
+      }
+    },
+    {
+      "family": "OpenAI",
+      "model": "GPT 6.2 (Sol)",
+      "envs": {
+        "us-ew": {
+          "available": true,
+          "first_seen": "2026-12-12"
         },
         "govcloud": {
           "available": false,

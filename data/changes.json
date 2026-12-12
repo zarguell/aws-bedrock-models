@@ -434,5 +434,173 @@
     "model": "Fable 5.2",
     "env": "govcloud",
     "env_label": "U.S. GovCloud \u2014 FedRAMP Class D"
+  },
+  {
+    "date": "2026-12-12",
+    "type": "added",
+    "family": "Amazon",
+    "model": "Amazon Ergo",
+    "env": "us-ew",
+    "env_label": "U.S. E/W \u2014 FedRAMP Class C"
+  },
+  {
+    "date": "2026-12-12",
+    "type": "added",
+    "family": "Amazon",
+    "model": "Titan Image Generator G1 v2",
+    "env": "us-ew",
+    "env_label": "U.S. E/W \u2014 FedRAMP Class C"
+  },
+  {
+    "date": "2026-12-12",
+    "type": "added",
+    "family": "Amazon",
+    "model": "Titan Multimodal Embeddings G1",
+    "env": "us-ew",
+    "env_label": "U.S. E/W \u2014 FedRAMP Class C"
+  },
+  {
+    "date": "2026-12-12",
+    "type": "added",
+    "family": "Amazon",
+    "model": "Titan Text Embeddings G1",
+    "env": "us-ew",
+    "env_label": "U.S. E/W \u2014 FedRAMP Class C"
+  },
+  {
+    "date": "2026-12-12",
+    "type": "added",
+    "family": "Amazon",
+    "model": "Titan Text Embeddings G1",
+    "env": "govcloud",
+    "env_label": "U.S. GovCloud \u2014 FedRAMP Class D"
+  },
+  {
+    "date": "2026-12-12",
+    "type": "added",
+    "family": "Amazon",
+    "model": "Titan Text Embeddings G1",
+    "env": "dod",
+    "env_label": "DoD \u2014 CSP SRG IL4/IL5"
+  },
+  {
+    "date": "2026-12-12",
+    "type": "added",
+    "family": "Amazon",
+    "model": "Titan Text Embeddings V2",
+    "env": "us-ew",
+    "env_label": "U.S. E/W \u2014 FedRAMP Class C"
+  },
+  {
+    "date": "2026-12-12",
+    "type": "added",
+    "family": "Amazon",
+    "model": "Titan Text Embeddings V2",
+    "env": "govcloud",
+    "env_label": "U.S. GovCloud \u2014 FedRAMP Class D"
+  },
+  {
+    "date": "2026-12-12",
+    "type": "added",
+    "family": "Amazon",
+    "model": "Titan Text Embeddings V2",
+    "env": "dod",
+    "env_label": "DoD \u2014 CSP SRG IL4/IL5"
+  },
+  {
+    "date": "2026-12-12",
+    "type": "added",
+    "family": "Anthropic",
+    "model": "Mythos 5.2",
+    "env": "govcloud",
+    "env_label": "U.S. GovCloud \u2014 FedRAMP Class D"
+  },
+  {
+    "date": "2026-12-12",
+    "type": "added",
+    "family": "OpenAI",
+    "model": "GPT 5.6 (Cyber) - Daybreak Red",
+    "env": "dod",
+    "env_label": "DoD \u2014 CSP SRG IL4/IL5"
+  },
+  {
+    "date": "2026-12-12",
+    "type": "added",
+    "family": "OpenAI",
+    "model": "GPT 6.2 (Astra)",
+    "env": "us-ew",
+    "env_label": "U.S. E/W \u2014 FedRAMP Class C"
+  },
+  {
+    "date": "2026-12-12",
+    "type": "added",
+    "family": "OpenAI",
+    "model": "GPT 6.2 (Sol)",
+    "env": "us-ew",
+    "env_label": "U.S. E/W \u2014 FedRAMP Class C"
+  },
+  {
+    "date": "2026-12-12",
+    "type": "removed",
+    "family": "Amazon Titan",
+    "model": "Image Generator G1 v2",
+    "env": "us-ew",
+    "env_label": "U.S. E/W \u2014 FedRAMP Class C"
+  },
+  {
+    "date": "2026-12-12",
+    "type": "removed",
+    "family": "Amazon Titan",
+    "model": "Multimodal Embeddings G1",
+    "env": "us-ew",
+    "env_label": "U.S. E/W \u2014 FedRAMP Class C"
+  },
+  {
+    "date": "2026-12-12",
+    "type": "removed",
+    "family": "Amazon Titan",
+    "model": "Text Embeddings G1",
+    "env": "us-ew",
+    "env_label": "U.S. E/W \u2014 FedRAMP Class C"
+  },
+  {
+    "date": "2026-12-12",
+    "type": "removed",
+    "family": "Amazon Titan",
+    "model": "Text Embeddings G1",
+    "env": "govcloud",
+    "env_label": "U.S. GovCloud \u2014 FedRAMP Class D"
+  },
+  {
+    "date": "2026-12-12",
+    "type": "removed",
+    "family": "Amazon Titan",
+    "model": "Text Embeddings G1",
+    "env": "dod",
+    "env_label": "DoD \u2014 CSP SRG IL4/IL5"
+  },
+  {
+    "date": "2026-12-12",
+    "type": "removed",
+    "family": "Amazon Titan",
+    "model": "Text Embeddings V2",
+    "env": "us-ew",
+    "env_label": "U.S. E/W \u2014 FedRAMP Class C"
+  },
+  {
+    "date": "2026-12-12",
+    "type": "removed",
+    "family": "Amazon Titan",
+    "model": "Text Embeddings V2",
+    "env": "govcloud",
+    "env_label": "U.S. GovCloud \u2014 FedRAMP Class D"
+  },
+  {
+    "date": "2026-12-12",
+    "type": "removed",
+    "family": "Amazon Titan",
+    "model": "Text Embeddings V2",
+    "env": "dod",
+    "env_label": "DoD \u2014 CSP SRG IL4/IL5"
   }
 ]
