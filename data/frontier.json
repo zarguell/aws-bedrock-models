@@ -43,5 +43,26 @@
         "first_seen": "2026-08-25"
       }
     }
+  },
+  {
+    "provider": "openai",
+    "llm_key": "openai/gpt-6.3-astra",
+    "display": "GPT-6.3 Astra",
+    "released": "2026-12-11",
+    "bedrock": null,
+    "envs": {
+      "us-ew": {
+        "available": false,
+        "first_seen": null
+      },
+      "govcloud": {
+        "available": false,
+        "first_seen": null
+      },
+      "dod": {
+        "available": false,
+        "first_seen": null
+      }
+    }
   }
 ]
