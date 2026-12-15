@@ -49,11 +49,14 @@
     "llm_key": "openai/gpt-6.3-astra",
     "display": "GPT-6.3 Astra",
     "released": "2026-12-11",
-    "bedrock": null,
+    "bedrock": {
+      "family": "OpenAI",
+      "model": "GPT-6.3 (Astra)"
+    },
     "envs": {
       "us-ew": {
-        "available": false,
-        "first_seen": null
+        "available": true,
+        "first_seen": "2026-12-15"
       },
       "govcloud": {
         "available": false,

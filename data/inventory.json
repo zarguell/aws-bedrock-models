@@ -1351,6 +1351,24 @@
       }
     },
     {
+      "family": "OpenAI",
+      "model": "GPT-6.3 (Astra)",
+      "envs": {
+        "us-ew": {
+          "available": true,
+          "first_seen": "2026-12-15"
+        },
+        "govcloud": {
+          "available": false,
+          "first_seen": null
+        },
+        "dod": {
+          "available": false,
+          "first_seen": null
+        }
+      }
+    },
+    {
       "family": "Stability AI",
       "model": "Stability Diffusion XL 1.0",
       "envs": {
